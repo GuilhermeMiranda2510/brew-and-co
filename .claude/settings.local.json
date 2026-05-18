@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(frontend-design:frontend-design)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Gui\\\\Desktop\\\\ClaudeCodeTest\\\\brew-and-co\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(ConvertTo-Csv -NoTypeInformation)",
+      "Bash(Out-String)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Gui\\\\Desktop\\\\ClaudeCodeTest\\\\brew-and-co\\\\app\" -Recurse)",
+      "Bash(Select-Object FullName, PSIsContainer)",
+      "Bash(Sort-Object FullName)"
+    ]
+  }
+}

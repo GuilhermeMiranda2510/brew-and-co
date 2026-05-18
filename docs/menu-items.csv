@@ -1,0 +1,21 @@
+categoria,nome,descricao,preco_brl,destaque
+Bebidas à Base de Espresso,Espresso Simples,"Dose única extraída lentamente de grãos Yirgacheffe torrados na semana. Encorpado, com acidez cítrica e final de chocolate amargo.",7.00,
+Bebidas à Base de Espresso,Espresso Duplo,"Dois shots sobrepostos para quem precisa da montanha toda de uma vez. Crema dourada espessa, amargor equilibrado.",10.00,popular
+Bebidas à Base de Espresso,Cappuccino da Trilha,"Espresso duplo com leite texturizado em microespuma densa. Proporção clássica italiana 1:1:1 — sem açúcar, sem adorno, sem desculpa.",15.00,favorito da casa
+Bebidas à Base de Espresso,Flat White,"Espresso ristretto com leite vaporizado sedoso em proporção menor — mais intenso que o latte, mais suave que o macchiato.",16.00,popular
+Bebidas à Base de Espresso,Latte de Mel de Montanha,"Espresso duplo com leite integral vaporizado e mel silvestre do interior de Minas Gerais. Adoçado pela natureza, não pela fábrica.",17.00,
+Bebidas à Base de Espresso,Macchiato de Baunilha,"Espresso encimado com uma colherada de espuma firme e extrato puro de baunilha de Madagascar. Pequeno, poderoso, aromático.",15.00,
+Bebidas à Base de Espresso,Mocha da Cimeira,"Espresso duplo com chocolate amargo 70% cacau diluído no leite texturizado. Para os que escalam e precisam de recompensa.",19.00,favorito da casa
+Bebidas Geladas,Cold Brew Nitro,"Cold brew macerado por 18 horas infundido com nitrogênio. Servido da torneira com textura de veludo e espuma natural. Zero açúcar.",21.00,popular
+Bebidas Geladas,Iced Latte Clássico,"Espresso duplo resfriado rapidamente e despejado sobre gelo com leite integral gelado. Refrescante como brisa no alto da trilha.",16.00,
+Bebidas Geladas,Cold Brew Caramelo Salgado,"Cold brew concentrado com calda de caramelo artesanal e uma pitada de flor de sal. Servido sobre pedras de gelo esculpidas.",20.00,popular
+Bebidas Geladas,Iced Matcha Latte,"Matcha cerimônia japonesa batido na tigela de bambu, emulsificado com leite de aveia gelado. Para os que exploram além do café.",18.00,novidade
+Bebidas Geladas,Frappé da Altitude,"Espresso duplo batido com gelo, leite e calda de baunilha até textura cremosa. Coberto com chantilly artesanal e pó de cacau.",20.00,
+Bebidas Geladas,Tônica de Espresso,"Espresso simples resfriado e vertido sobre água tônica com gelo e casca de laranja. Amargo, efervescente, surpreendente.",17.00,novidade
+Bebidas Geladas,Chocolate Gelado da Serra,"Chocolate belga 54% dissolvido a quente, resfriado e servido com leite integral e gelo. Rico, denso e honesto.",17.00,
+Sanduíches,Croissant de Presunto Cru e Gruyère,"Croissant folhado assado diariamente, recheado com presunto cru italiano, queijo Gruyère suíço e mostarda de Dijon. Tostado até dourar.",22.00,popular
+Sanduíches,Brioche de Rosbife Defumado,"Pão brioche levemente brioche com rosbife defumado em baixa temperatura, rúcula selvagem, creme de rábano e cebola roxa em conserva.",32.00,favorito da casa
+Sanduíches,Wrap de Frango Grelhado com Pesto,"Tortilha de trigo com frango marinado em ervas e grelhado, pesto de manjericão fresco, tomate-cereja assado e mussarela de búfala.",26.00,
+Sanduíches,Focaccia de Burrata e Tomate Assado,"Focaccia assada no dia com burrata cremosa, tomates-cereja assados lentamente no forno de pedra, azeite extra-virgem e manjericão fresco.",28.00,favorito da casa
+Sanduíches,Bagel de Salmão Escandinavo,"Bagel de gergelim com cream cheese de ervas, salmão defumado norueguês, alcaparras, pepino em lâminas e dill fresco.",33.00,popular
+Sanduíches,Ciabatta Caprese,"Ciabatta artesanal tostada com mussarela de búfala fresca, tomate italiano, folhas de manjericão e redução de aceto balsâmico envelhecido.",24.00,
